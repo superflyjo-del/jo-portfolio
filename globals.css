@@ -1,0 +1,231 @@
+:root {
+  --bg: #0a0a0a;
+  --bg-alt: #111111;
+  --text: #f5f1ea;
+  --muted: rgba(245, 241, 234, 0.72);
+  --muted-2: rgba(245, 241, 234, 0.52);
+  --accent: #d5c7af;
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.section-pad {
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
+.section-alt { background: var(--bg-alt); }
+
+.eyebrow {
+  margin: 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.34em;
+  color: rgba(213, 199, 175, 0.7);
+}
+
+.hero-title {
+  margin: 24px 0 0;
+  max-width: 1000px;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 0.96;
+  font-weight: 600;
+}
+
+.hero-copy, .section-copy, .principle-copy, .case-summary, .perspective-copy {
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.hero-copy {
+  margin-top: 32px;
+  max-width: 760px;
+  font-size: 1.125rem;
+}
+
+.chip-wrap {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.chip {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  color: rgba(245, 241, 234, 0.76);
+}
+
+.perspective-box {
+  border-left: 1px solid rgba(213, 199, 175, 0.4);
+  padding-left: 32px;
+}
+
+.perspective-copy {
+  margin-top: 20px;
+  font-size: 1.05rem;
+}
+
+.stats-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 72px 0;
+}
+
+.stat-card, .case-card, .principle-card, .contact-card {
+  border: 1px solid var(--border);
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.stat-card { padding: 24px; }
+.stat-value {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 600;
+}
+.stat-label {
+  margin: 16px 0 0;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: rgba(245, 241, 234, 0.68);
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 48px;
+}
+
+.section-title {
+  margin: 20px 0 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.08;
+  font-weight: 600;
+}
+
+.section-copy { margin-top: 24px; max-width: 430px; }
+
+.cards-stack { display: flex; flex-direction: column; gap: 24px; }
+.case-card { padding: 28px; }
+.case-layout {
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+}
+.case-main { max-width: 720px; }
+.case-title {
+  margin: 12px 0 0;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  line-height: 1.15;
+}
+.case-summary { margin-top: 16px; }
+.case-impact {
+  min-width: 240px;
+  border-left: 1px solid var(--border);
+  padding-left: 20px;
+}
+.impact-title {
+  margin: 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  color: rgba(245, 241, 234, 0.45);
+}
+.impact-list { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+.impact-item {
+  display: flex;
+  gap: 12px;
+  color: rgba(245, 241, 234, 0.72);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+.impact-dot {
+  margin-top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.principle-card { padding: 24px; }
+.principle-title { margin: 0; font-size: 1.25rem; }
+.principle-copy { margin-top: 16px; }
+
+.contact-card {
+  padding: 32px;
+  background: #121212;
+  border-color: rgba(213, 199, 175, 0.25);
+}
+.contact-grid {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 32px;
+  align-items: end;
+}
+.contact-meta {
+  text-align: right;
+  color: rgba(245, 241, 234, 0.82);
+  line-height: 1.9;
+}
+
+@media (max-width: 1100px) {
+  .stats-grid,
+  .work-grid,
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .stats-grid,
+  .principles-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .case-layout {
+    flex-direction: column;
+  }
+
+  .case-impact, .perspective-box {
+    border-left: none;
+    border-top: 1px solid var(--border);
+    padding-left: 0;
+    padding-top: 20px;
+  }
+
+  .contact-meta {
+    text-align: left;
+  }
+}
